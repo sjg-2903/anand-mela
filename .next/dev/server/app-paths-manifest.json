@@ -1,0 +1,5 @@
+{
+  "/experience/page": "app/experience/page.js",
+  "/get-involved/page": "app/get-involved/page.js",
+  "/page": "app/page.js"
+}
